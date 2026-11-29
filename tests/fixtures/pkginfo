@@ -1,0 +1,18 @@
+# generated fixture
+pkgname = widget
+pkgbase = widget-base
+pkgver = 2:1.2.3-4
+pkgdesc = A widget
+url = https://example.invalid/widget
+arch = any
+builddate = 1700000000
+packager = Example
+size = 123456
+license = MIT
+license = GPL
+group = tools
+depend = libc>=2:2.0
+optdepend = viewer: draws images
+provides = virtual-widget=2:1.2.3-4
+backup = etc/widget.conf
+xdata = pkgtype=pkg

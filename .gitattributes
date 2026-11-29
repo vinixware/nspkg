@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.bat eol=crlf
+
+*.v linguist-language=V
+*.vv linguist-language=V
+*.vsh linguist-language=V
+v.mod linguist-language=V
+.vdocignore linguist-language=ignore
+
+# metadata fixtures retain section terminators and whitespace-bearing values.
+tests/fixtures/local_desc whitespace=-blank-at-eof,-blank-at-eol
+tests/fixtures/local_files whitespace=-blank-at-eof,-blank-at-eol

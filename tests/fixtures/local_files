@@ -1,0 +1,11 @@
+%FILES%
+usr/bin/widget
+etc/widget.conf
+usr/
+usr/bin/
+
+%BACKUP%
+etc/widget.conf	abc123
+etc/other.conf
+etc/empty.conf	
+

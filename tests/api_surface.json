@@ -1,0 +1,6448 @@
+{
+  "constants": {
+    "db_usage_all": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "ident",
+                        "value": "DBUsage"
+                      }
+                    ],
+                    "kind": "selector",
+                    "value": "sync"
+                  },
+                  {
+                    "kind": "enum_val",
+                    "value": "search"
+                  }
+                ],
+                "kind": "infix",
+                "op": "pipe"
+              },
+              {
+                "kind": "enum_val",
+                "value": "install"
+              }
+            ],
+            "kind": "infix",
+            "op": "pipe"
+          },
+          {
+            "kind": "enum_val",
+            "value": "upgrade"
+          }
+        ],
+        "kind": "infix",
+        "op": "pipe"
+      }
+    ],
+    "trans_flag_0": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "kind": "ident",
+                "value": "TransFlag"
+              }
+            ],
+            "kind": "selector",
+            "value": "zero"
+          }
+        ],
+        "kind": "call"
+      }
+    ]
+  },
+  "enums": {
+    "Caps": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "0"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "nls"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "downloader"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "2"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "signatures"
+        }
+      ],
+      "kind": "flag"
+    },
+    "DBUsage": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "0"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "sync"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "search"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "2"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "install"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "3"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "upgrade"
+        }
+      ],
+      "kind": "flag"
+    },
+    "Depmod": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "any"
+        },
+        {
+          "kind": "enum_field",
+          "value": "equal"
+        },
+        {
+          "kind": "enum_field",
+          "value": "at_least"
+        },
+        {
+          "kind": "enum_field",
+          "value": "at_most"
+        },
+        {
+          "kind": "enum_field",
+          "value": "greater_than"
+        },
+        {
+          "kind": "enum_field",
+          "value": "less_than"
+        }
+      ],
+      "kind": "enum"
+    },
+    "DownloadEventType": {
+      "fields": [
+        {
+          "kind": "enum_field",
+          "value": "init"
+        },
+        {
+          "kind": "enum_field",
+          "value": "progress"
+        },
+        {
+          "kind": "enum_field",
+          "value": "retry"
+        },
+        {
+          "kind": "enum_field",
+          "value": "completed"
+        }
+      ],
+      "kind": "enum"
+    },
+    "Errno": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "0"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "ok"
+        },
+        {
+          "kind": "enum_field",
+          "value": "memory"
+        },
+        {
+          "kind": "enum_field",
+          "value": "system"
+        },
+        {
+          "kind": "enum_field",
+          "value": "badperms"
+        },
+        {
+          "kind": "enum_field",
+          "value": "not_a_file"
+        },
+        {
+          "kind": "enum_field",
+          "value": "not_a_dir"
+        },
+        {
+          "kind": "enum_field",
+          "value": "wrong_args"
+        },
+        {
+          "kind": "enum_field",
+          "value": "disk_space"
+        },
+        {
+          "kind": "enum_field",
+          "value": "handle_null"
+        },
+        {
+          "kind": "enum_field",
+          "value": "handle_not_null"
+        },
+        {
+          "kind": "enum_field",
+          "value": "handle_lock"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_open"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_create"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_null"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_not_null"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_not_found"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_invalid"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_invalid_sig"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_version"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_write"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_remove"
+        },
+        {
+          "kind": "enum_field",
+          "value": "server_bad_url"
+        },
+        {
+          "kind": "enum_field",
+          "value": "server_none"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_not_null"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_null"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_dup_target"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_dup_filename"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_not_initialized"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_not_prepared"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_abort"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_type"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_not_locked"
+        },
+        {
+          "kind": "enum_field",
+          "value": "trans_hook_failed"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_not_found"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_ignored"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_invalid"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_invalid_checksum"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_invalid_sig"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_missing_sig"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_open"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_cant_remove"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_invalid_name"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_invalid_arch"
+        },
+        {
+          "kind": "enum_field",
+          "value": "sig_missing"
+        },
+        {
+          "kind": "enum_field",
+          "value": "sig_invalid"
+        },
+        {
+          "kind": "enum_field",
+          "value": "unsatisfied_deps"
+        },
+        {
+          "kind": "enum_field",
+          "value": "conflicting_deps"
+        },
+        {
+          "kind": "enum_field",
+          "value": "file_conflicts"
+        },
+        {
+          "kind": "enum_field",
+          "value": "retrieve_prepare"
+        },
+        {
+          "kind": "enum_field",
+          "value": "retrieve"
+        },
+        {
+          "kind": "enum_field",
+          "value": "invalid_regex"
+        },
+        {
+          "kind": "enum_field",
+          "value": "libarchive"
+        },
+        {
+          "kind": "enum_field",
+          "value": "libcurl"
+        },
+        {
+          "kind": "enum_field",
+          "value": "external_download"
+        },
+        {
+          "kind": "enum_field",
+          "value": "gpgme"
+        },
+        {
+          "kind": "enum_field",
+          "value": "missing_capability_signatures"
+        }
+      ],
+      "kind": "enum"
+    },
+    "EventType": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "checkdeps_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "checkdeps_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "fileconflicts_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "fileconflicts_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "resolvedeps_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "resolvedeps_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "interconflicts_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "interconflicts_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "transaction_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "transaction_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "package_operation_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "package_operation_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "integrity_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "integrity_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "load_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "load_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "scriptlet_info"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_retrieve_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_retrieve_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "db_retrieve_failed"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_retrieve_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_retrieve_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pkg_retrieve_failed"
+        },
+        {
+          "kind": "enum_field",
+          "value": "diskspace_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "diskspace_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "optdep_removal"
+        },
+        {
+          "kind": "enum_field",
+          "value": "database_missing"
+        },
+        {
+          "kind": "enum_field",
+          "value": "keyring_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "keyring_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "key_download_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "key_download_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pacnew_created"
+        },
+        {
+          "kind": "enum_field",
+          "value": "pacsave_created"
+        },
+        {
+          "kind": "enum_field",
+          "value": "hook_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "hook_done"
+        },
+        {
+          "kind": "enum_field",
+          "value": "hook_run_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "hook_run_done"
+        }
+      ],
+      "kind": "enum"
+    },
+    "FileConflictType": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "target"
+        },
+        {
+          "kind": "enum_field",
+          "value": "filesystem"
+        }
+      ],
+      "kind": "enum"
+    },
+    "HookWhen": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "pre_transaction"
+        },
+        {
+          "kind": "enum_field",
+          "value": "post_transaction"
+        }
+      ],
+      "kind": "enum"
+    },
+    "LogLevel": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "0"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "error"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "warning"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "2"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "debug"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "3"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "function"
+        }
+      ],
+      "kind": "flag"
+    },
+    "PackageFrom": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "file"
+        },
+        {
+          "kind": "enum_field",
+          "value": "localdb"
+        },
+        {
+          "kind": "enum_field",
+          "value": "syncdb"
+        }
+      ],
+      "kind": "enum"
+    },
+    "PackageOperation": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "install"
+        },
+        {
+          "kind": "enum_field",
+          "value": "upgrade"
+        },
+        {
+          "kind": "enum_field",
+          "value": "reinstall"
+        },
+        {
+          "kind": "enum_field",
+          "value": "downgrade"
+        },
+        {
+          "kind": "enum_field",
+          "value": "remove"
+        }
+      ],
+      "kind": "enum"
+    },
+    "PackageReason": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "0"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "explicit"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "depend"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "2"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "unknown"
+        }
+      ],
+      "kind": "enum"
+    },
+    "PkgValidation": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "0"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "unknown"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "0"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "none"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "md5sum"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "2"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "sha256sum"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "3"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "signature"
+        }
+      ],
+      "kind": "enum"
+    },
+    "Progress": {
+      "fields": [
+        {
+          "kind": "enum_field",
+          "value": "add_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "upgrade_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "downgrade_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "reinstall_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "remove_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "conflicts_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "diskspace_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "integrity_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "load_start"
+        },
+        {
+          "kind": "enum_field",
+          "value": "keyring_start"
+        }
+      ],
+      "kind": "enum"
+    },
+    "QuestionType": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "0"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "install_ignorepkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "replace_pkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "2"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "conflict_pkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "3"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "corrupted_pkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "4"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "remove_pkgs"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "5"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "select_provider"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "kind": "int_literal",
+                  "value": "1"
+                },
+                {
+                  "kind": "int_literal",
+                  "value": "6"
+                }
+              ],
+              "kind": "infix",
+              "op": "left_shift"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "import_key"
+        }
+      ],
+      "kind": "enum"
+    },
+    "SigLevel": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "0"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "package"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "1"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "package_optional"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "2"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "package_marginal_ok"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "3"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "package_unknown_ok"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "10"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "database"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "11"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "database_optional"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "12"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "database_marginal_ok"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "13"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "database_unknown_ok"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "30"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "use_default"
+        }
+      ],
+      "kind": "flag"
+    },
+    "SigStatus": {
+      "fields": [
+        {
+          "kind": "enum_field",
+          "value": "valid"
+        },
+        {
+          "kind": "enum_field",
+          "value": "key_expired"
+        },
+        {
+          "kind": "enum_field",
+          "value": "sig_expired"
+        },
+        {
+          "kind": "enum_field",
+          "value": "key_unknown"
+        },
+        {
+          "kind": "enum_field",
+          "value": "key_disabled"
+        },
+        {
+          "kind": "enum_field",
+          "value": "invalid"
+        }
+      ],
+      "kind": "enum"
+    },
+    "SigValidity": {
+      "fields": [
+        {
+          "kind": "enum_field",
+          "value": "full"
+        },
+        {
+          "kind": "enum_field",
+          "value": "marginal"
+        },
+        {
+          "kind": "enum_field",
+          "value": "never"
+        },
+        {
+          "kind": "enum_field",
+          "value": "unknown"
+        }
+      ],
+      "kind": "enum"
+    },
+    "TransFlag": {
+      "fields": [
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "0"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "no_deps"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "2"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "no_save"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "3"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "no_depversion"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "4"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "cascade"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "5"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "recurse"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "6"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "db_only"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "7"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "no_hooks"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "8"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "all_deps"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "9"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "download_only"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "10"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "no_scriptlet"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "11"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "no_conflicts"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "13"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "needed"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "14"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "all_explicit"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "15"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "unneeded"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "16"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "recurse_all"
+        },
+        {
+          "children": [
+            {
+              "kind": "int_literal",
+              "value": "17"
+            }
+          ],
+          "kind": "enum_field",
+          "value": "nolock"
+        }
+      ],
+      "kind": "flag"
+    }
+  },
+  "functions": {
+    "Backup.get_hash": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Backup"
+        }
+      ],
+      "returns": "string"
+    },
+    "Backup.get_name": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Backup"
+        }
+      ],
+      "returns": "string"
+    },
+    "Conflict.free": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Conflict"
+        }
+      ],
+      "returns": "void"
+    },
+    "DB.add_cache_server": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "DB.add_server": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "DB.check_pgp_signature": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "?&SigList"
+    },
+    "DB.get_cache_servers": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "?&List"
+    },
+    "DB.get_group": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?&Group"
+    },
+    "DB.get_groupcache": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "?&List"
+    },
+    "DB.get_handle": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "&Handle"
+    },
+    "DB.get_name": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "string"
+    },
+    "DB.get_pkg": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?&Package"
+    },
+    "DB.get_pkgcache": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "?&List"
+    },
+    "DB.get_servers": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "&List"
+    },
+    "DB.get_siglevel": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "SigLevel"
+    },
+    "DB.get_usage": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "?DBUsage"
+    },
+    "DB.get_valid": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "!bool"
+    },
+    "DB.remove_cache_server": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "DB.remove_server": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "DB.search": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!&List"
+    },
+    "DB.set_cache_servers": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "DB.set_servers": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "DB.set_usage": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "DBUsage"
+        }
+      ],
+      "returns": "!"
+    },
+    "DB.unregister": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DB"
+        }
+      ],
+      "returns": "!"
+    },
+    "DepMissing.free": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&DepMissing"
+        }
+      ],
+      "returns": "void"
+    },
+    "Depend.compute_string": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Depend"
+        }
+      ],
+      "returns": "string"
+    },
+    "Depend.free": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Depend"
+        }
+      ],
+      "returns": "void"
+    },
+    "Depend.get_desc": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "Depend"
+        }
+      ],
+      "returns": "string"
+    },
+    "Depend.get_name": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "Depend"
+        }
+      ],
+      "returns": "string"
+    },
+    "Depend.get_version": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "Depend"
+        }
+      ],
+      "returns": "string"
+    },
+    "Errno.ierror": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "Errno"
+        }
+      ],
+      "returns": "IError"
+    },
+    "Errno.strerror": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "Errno"
+        }
+      ],
+      "returns": "string"
+    },
+    "FileConflict.free": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&FileConflict"
+        }
+      ],
+      "returns": "void"
+    },
+    "Filelist.contains": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Filelist"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?&File"
+    },
+    "Filelist.names": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Filelist"
+        }
+      ],
+      "returns": "[]string"
+    },
+    "Group.get_name": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Group"
+        }
+      ],
+      "returns": "string"
+    },
+    "Handle.add_pkg": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&Package"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.broken_dependents": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "[]&Package"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "![]&Package"
+    },
+    "Handle.checkconflicts": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.checkdeps": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "int"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.db_update": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "bool"
+        }
+      ],
+      "returns": "!bool"
+    },
+    "Handle.errno": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "Errno"
+    },
+    "Handle.error": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "IError"
+    },
+    "Handle.extract_keyid": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&u8"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "uint"
+        }
+      ],
+      "returns": "!&List"
+    },
+    "Handle.fetch_pkgurl": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!&List"
+    },
+    "Handle.find_dbs_satisfier": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?&Package"
+    },
+    "Handle.find_local_pkg": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?&Package"
+    },
+    "Handle.get_fetchcb_ctx": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "voidptr"
+    },
+    "Handle.get_localdb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "!&DB"
+    },
+    "Handle.get_syncdbs": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "!&List"
+    },
+    "Handle.log_action": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_add_architecture": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_add_assumeinstalled": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&Depend"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_add_cachedir": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_add_hookdir": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_add_ignore_group": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_add_ignore_pkg": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_add_no_extract": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_add_noupgrade": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_add_overwrite_file": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_get_architectures": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "?&List"
+    },
+    "Handle.option_get_cachedirs": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.option_get_checkspace": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Handle.option_get_dbext": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "string"
+    },
+    "Handle.option_get_dbpath": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "string"
+    },
+    "Handle.option_get_default_siglevel": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "?SigLevel"
+    },
+    "Handle.option_get_disable_dl_timeout": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Handle.option_get_disable_sandbox": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Handle.option_get_disable_sandbox_filesystem": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Handle.option_get_disable_sandbox_syscalls": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Handle.option_get_dlcb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "CbDownload"
+    },
+    "Handle.option_get_dlcb_ctx": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "voidptr"
+    },
+    "Handle.option_get_eventcb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "CbEvent"
+    },
+    "Handle.option_get_eventcb_ctx": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "voidptr"
+    },
+    "Handle.option_get_fetchcb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "CbFetch"
+    },
+    "Handle.option_get_gpgdir": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "string"
+    },
+    "Handle.option_get_hookdirs": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "?&List"
+    },
+    "Handle.option_get_ignore_groups": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.option_get_ignore_pkgs": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.option_get_local_file_siglevel": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "?SigLevel"
+    },
+    "Handle.option_get_lockfile": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "string"
+    },
+    "Handle.option_get_logcb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "CbLog"
+    },
+    "Handle.option_get_logcb_ctx": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "voidptr"
+    },
+    "Handle.option_get_logcb_line": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "CbLogLine"
+    },
+    "Handle.option_get_logcb_line_ctx": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "voidptr"
+    },
+    "Handle.option_get_logfile": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "string"
+    },
+    "Handle.option_get_no_extracts": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.option_get_noupgrades": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.option_get_overwrite_files": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.option_get_parallel_downloads": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "int"
+    },
+    "Handle.option_get_progresscb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "CbProgress"
+    },
+    "Handle.option_get_progresscb_ctx": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "voidptr"
+    },
+    "Handle.option_get_questioncb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "CbQuestion"
+    },
+    "Handle.option_get_questioncb_ctx": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "voidptr"
+    },
+    "Handle.option_get_remote_file_siglevel": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "?SigLevel"
+    },
+    "Handle.option_get_root": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "string"
+    },
+    "Handle.option_get_sandboxuser": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "string"
+    },
+    "Handle.option_get_usesyslog": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Handle.option_match_no_extract": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Handle.option_match_no_upgrade": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Handle.option_remove_architecture": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_remove_assumeinstalled": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&Depend"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_remove_cachedir": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_remove_hookdir": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_remove_ignore_group": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_remove_ignore_pkg": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_remove_no_extract": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_remove_noupgrade": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_remove_overwrite_file": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_architectures": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_assumeinstalled": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_cachedirs": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_checkspace": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "int"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_dbext": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_default_siglevel": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "SigLevel"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_disable_dl_timeout": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "u16"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_disable_sandbox": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "u16"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_disable_sandbox_filesystem": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "u16"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_disable_sandbox_syscalls": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "u16"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_dlcb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "CbDownload"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_eventcb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "CbEvent"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_fetchcb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "CbFetch"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_gpgdir": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_hookdirs": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_ignore_groups": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_ignore_pkgs": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_local_file_siglevel": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "SigLevel"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_logcb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "CbLog"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_logcb_line": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "CbLogLine"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_logfile": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_no_extracts": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_noupgrades": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_overwrite_files": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_parallel_downloads": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "u32"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_progresscb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "CbProgress"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_questioncb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "CbQuestion"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_remote_file_siglevel": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "SigLevel"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_sandboxuser": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.option_set_usesyslog": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "int"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.outdated_deps": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&Package"
+        }
+      ],
+      "returns": "[]&Package"
+    },
+    "Handle.pkg_load": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "int"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "int"
+        }
+      ],
+      "returns": "!&Package"
+    },
+    "Handle.pkg_should_ignore": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&Package"
+        }
+      ],
+      "returns": "int"
+    },
+    "Handle.register_syncdb": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "int"
+        }
+      ],
+      "returns": "!&DB"
+    },
+    "Handle.release": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.remove_pkg": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&Package"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.resolve_dep": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?&Package"
+    },
+    "Handle.sandbox_setup_child": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "bool"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.strip_db_prefix": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "string"
+    },
+    "Handle.sync_sysupgrade": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "bool"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.trans_commit": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "!&List"
+    },
+    "Handle.trans_get_add": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.trans_get_flags": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "TransFlag"
+    },
+    "Handle.trans_get_remove": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Handle.trans_init": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "TransFlag"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.trans_interrupt": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.trans_prepare": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "!&List"
+    },
+    "Handle.trans_prepare_problems": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "([]DepProblem, ?IError)"
+    },
+    "Handle.trans_release": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.unlock": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "!"
+    },
+    "Handle.unlock_async": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "int"
+    },
+    "Handle.unneeded_closure": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "[]&Package"
+        }
+      ],
+      "returns": "[]&Package"
+    },
+    "Handle.unregister_all_syncdbs": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "!"
+    },
+    "List.add": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.add_sorted": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "ListFnCmp"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.append": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.append_strdup": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.cmp_unsorted": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "ListFnCmp"
+        }
+      ],
+      "returns": "int"
+    },
+    "List.copy": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.copy_data": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "uint"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.count": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "uint"
+    },
+    "List.dbs": {
+      "parameters": [
+        {
+          "mutable": true,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "[]&DB"
+    },
+    "List.depends": {
+      "parameters": [
+        {
+          "mutable": true,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "[]&Depend"
+    },
+    "List.diff": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "ListFnCmp"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.diff_sorted": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "ListFnCmp"
+        }
+      ],
+      "returns": "(&List, &List)"
+    },
+    "List.find": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "ListFnCmp"
+        }
+      ],
+      "returns": "?voidptr"
+    },
+    "List.find_group_pkgs": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.find_ptr": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "?voidptr"
+    },
+    "List.find_satisfier": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?&Package"
+    },
+    "List.find_str": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?string"
+    },
+    "List.free": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "void"
+    },
+    "List.free_inner": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "ListFnFree"
+        }
+      ],
+      "returns": "void"
+    },
+    "List.get_backup": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "?&Backup"
+    },
+    "List.get_db": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "?&DB"
+    },
+    "List.get_depend": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "?&Depend"
+    },
+    "List.get_group": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "?&Group"
+    },
+    "List.get_pkg": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "?&Package"
+    },
+    "List.get_str": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "?string"
+    },
+    "List.groups": {
+      "parameters": [
+        {
+          "mutable": true,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "[]&Group"
+    },
+    "List.join": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.last": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.mmerge": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "ListFnCmp"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.msort": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "uint"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "ListFnCmp"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.next": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.nth": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "uint"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.pkg_find": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?&Package"
+    },
+    "List.pkgs": {
+      "parameters": [
+        {
+          "mutable": true,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "[]&Package"
+    },
+    "List.previous": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.remove": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "ListFnCmp"
+        }
+      ],
+      "returns": "(&List, voidptr)"
+    },
+    "List.remove_dupes": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.remove_item": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.remove_str": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "(&List, &u8)"
+    },
+    "List.reverse": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.strdup": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "&List"
+    },
+    "List.strs": {
+      "parameters": [
+        {
+          "mutable": true,
+          "receiver": true,
+          "type": "&List"
+        }
+      ],
+      "returns": "[]string"
+    },
+    "List.sync_get_new_version": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&Package"
+    },
+    "List.to_array": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&List"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "uint"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "uint"
+        }
+      ],
+      "returns": "?voidptr"
+    },
+    "Package.changelog_close": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "!"
+    },
+    "Package.changelog_open": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "voidptr"
+    },
+    "Package.changelog_read": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "uint"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "voidptr"
+        }
+      ],
+      "returns": "uint"
+    },
+    "Package.check_pgp_signature": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "?&SigList"
+    },
+    "Package.checkmd5sum": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "int"
+    },
+    "Package.compute_optional_for": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "[]string"
+    },
+    "Package.compute_required_by": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "[]string"
+    },
+    "Package.download_size": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "i64"
+    },
+    "Package.free_pkg": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "!"
+    },
+    "Package.get_arch": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_backup": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_base": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_base64_sig": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_build_date": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "Time"
+    },
+    "Package.get_check_depends": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_conflicts": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_db": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "!&DB"
+    },
+    "Package.get_depends": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_desc": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_filename": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_files": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&Filelist"
+    },
+    "Package.get_groups": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_handle": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&Handle"
+    },
+    "Package.get_install_date": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "Time"
+    },
+    "Package.get_isize": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "i64"
+    },
+    "Package.get_licenses": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_make_depends": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_md5_sum": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_name": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_opt_depends": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_origin": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "PackageFrom"
+    },
+    "Package.get_packager": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_provides": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_reason": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "PackageReason"
+    },
+    "Package.get_replaces": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.get_sha256_sum": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_sig": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&uint"
+        }
+      ],
+      "returns": "!&u8"
+    },
+    "Package.get_size": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "i64"
+    },
+    "Package.get_url": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_validation": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "PkgValidation"
+    },
+    "Package.get_version": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "string"
+    },
+    "Package.get_xdata": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&List"
+    },
+    "Package.has_scriptlet": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Package.is_unrequired": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Package.mtree_close": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&C.Archive"
+        }
+      ],
+      "returns": "!"
+    },
+    "Package.mtree_next": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&C.Archive"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&C.Archive_entry"
+        }
+      ],
+      "returns": "!"
+    },
+    "Package.mtree_open": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        }
+      ],
+      "returns": "&C.Archive"
+    },
+    "Package.mtree_step": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&C.Archive"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&&C.Archive_entry"
+        }
+      ],
+      "returns": "!bool"
+    },
+    "Package.satisfies": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&Depend"
+        }
+      ],
+      "returns": "bool"
+    },
+    "Package.set_reason": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&Package"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "PackageReason"
+        }
+      ],
+      "returns": "!"
+    },
+    "SigList.cleanup": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": true,
+          "type": "&SigList"
+        }
+      ],
+      "returns": "!"
+    },
+    "capabilities": {
+      "parameters": [],
+      "returns": "Caps"
+    },
+    "compute_md5sum": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?string"
+    },
+    "compute_sha256sum": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "?string"
+    },
+    "decode_signature": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&uint"
+        }
+      ],
+      "returns": "!&u8"
+    },
+    "dep_from_string": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "&Depend"
+    },
+    "initialize": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "!&Handle"
+    },
+    "option_get_assume_installed": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "&Handle"
+        }
+      ],
+      "returns": "?&List"
+    },
+    "pkg_vercmp": {
+      "parameters": [
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        },
+        {
+          "mutable": false,
+          "receiver": false,
+          "type": "string"
+        }
+      ],
+      "returns": "int"
+    },
+    "version": {
+      "parameters": [],
+      "returns": "string"
+    }
+  },
+  "records": {
+    "Backup": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "name"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "hash"
+        }
+      ],
+      "kind": "struct"
+    },
+    "Conflict": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "package1"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "package2"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Depend",
+          "value": "reason"
+        }
+      ],
+      "kind": "struct"
+    },
+    "DB": {
+      "fields": [],
+      "kind": "struct"
+    },
+    "DepMissing": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "target"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Depend",
+          "value": "depend"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "causingpkg"
+        }
+      ],
+      "kind": "struct"
+    },
+    "DepProblem": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "string",
+          "value": "target"
+        },
+        {
+          "kind": "field_decl",
+          "type": "string",
+          "value": "depend"
+        },
+        {
+          "kind": "field_decl",
+          "type": "string",
+          "value": "causing"
+        }
+      ],
+      "kind": "struct"
+    },
+    "Depend": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "name"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "version"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "desc"
+        },
+        {
+          "kind": "field_decl",
+          "type": "u64",
+          "value": "name_hash"
+        },
+        {
+          "kind": "field_decl",
+          "type": "Depmod",
+          "value": "mod"
+        }
+      ],
+      "kind": "struct"
+    },
+    "DownloadEventCompleted": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "i64",
+          "value": "total"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "result"
+        }
+      ],
+      "kind": "struct"
+    },
+    "DownloadEventInit": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "optional"
+        }
+      ],
+      "kind": "struct"
+    },
+    "DownloadEventProgress": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "i64",
+          "value": "downloaded"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i64",
+          "value": "total"
+        }
+      ],
+      "kind": "struct"
+    },
+    "DownloadEventRetry": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "resume"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventAny": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventDatabaseMissing": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "dbname"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventHook": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "HookWhen",
+          "value": "when"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventHookRun": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "name"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "desc"
+        },
+        {
+          "kind": "field_decl",
+          "type": "uint",
+          "value": "position"
+        },
+        {
+          "kind": "field_decl",
+          "type": "uint",
+          "value": "total"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventOptDepRemoval": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "pkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Depend",
+          "value": "optdep"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventPackageOperation": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "PackageOperation",
+          "value": "operation"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "oldpkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "newpkg"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventPacnewCreated": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "from_noupgrade"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "oldpkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "newpkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "file"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventPacsaveCreated": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "oldpkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "file"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventPkgDownload": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "file"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventPkgRetrieve": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "uint",
+          "value": "num"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i64",
+          "value": "total_size"
+        }
+      ],
+      "kind": "struct"
+    },
+    "EventScriptletInfo": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "EventType",
+          "value": "type_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "line"
+        }
+      ],
+      "kind": "struct"
+    },
+    "File": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "name"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i64",
+          "value": "size"
+        },
+        {
+          "kind": "field_decl",
+          "type": "u32",
+          "value": "mode"
+        }
+      ],
+      "kind": "struct"
+    },
+    "FileConflict": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "target"
+        },
+        {
+          "kind": "field_decl",
+          "type": "FileConflictType",
+          "value": "type_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "file"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "ctarget"
+        }
+      ],
+      "kind": "struct"
+    },
+    "Filelist": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "uint",
+          "value": "count"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&File",
+          "value": "files"
+        }
+      ],
+      "kind": "struct"
+    },
+    "Group": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "name"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&List",
+          "value": "packages"
+        }
+      ],
+      "kind": "struct"
+    },
+    "Handle": {
+      "fields": [],
+      "kind": "struct"
+    },
+    "HandleW": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Handle",
+          "value": "handle"
+        },
+        {
+          "kind": "field_decl",
+          "type": "Errno",
+          "value": "err"
+        }
+      ],
+      "kind": "struct"
+    },
+    "List": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "voidptr",
+          "value": "data"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&List",
+          "value": "prev"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&List",
+          "value": "next"
+        }
+      ],
+      "kind": "struct"
+    },
+    "PGPKey": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "voidptr",
+          "value": "data"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "fingerprint"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "uid"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "name"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "email"
+        },
+        {
+          "kind": "field_decl",
+          "type": "Time",
+          "value": "created"
+        },
+        {
+          "kind": "field_decl",
+          "type": "Time",
+          "value": "expires"
+        },
+        {
+          "kind": "field_decl",
+          "type": "u32",
+          "value": "length"
+        },
+        {
+          "kind": "field_decl",
+          "type": "u32",
+          "value": "revoked"
+        }
+      ],
+      "kind": "struct"
+    },
+    "Package": {
+      "fields": [],
+      "kind": "struct"
+    },
+    "PkgXdata": {
+      "fields": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "name"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "value"
+        }
+      ],
+      "kind": "struct"
+    },
+    "QuestionAny": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "QuestionType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "answer"
+        }
+      ],
+      "kind": "struct"
+    },
+    "QuestionConflict": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "QuestionType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "remove_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Conflict",
+          "value": "conflict"
+        }
+      ],
+      "kind": "struct"
+    },
+    "QuestionCorrupted": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "QuestionType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "remove_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "filepath"
+        },
+        {
+          "kind": "field_decl",
+          "type": "Errno",
+          "value": "reason"
+        }
+      ],
+      "kind": "struct"
+    },
+    "QuestionImportKey": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "QuestionType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "import_"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "uid"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&u8",
+          "value": "fingerprint"
+        }
+      ],
+      "kind": "struct"
+    },
+    "QuestionInstallIgnorePkg": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "QuestionType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "install"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "pkg"
+        }
+      ],
+      "kind": "struct"
+    },
+    "QuestionRemovePkgs": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "QuestionType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "skip"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&List",
+          "value": "packages"
+        }
+      ],
+      "kind": "struct"
+    },
+    "QuestionReplace": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "QuestionType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "replace"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "oldpkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Package",
+          "value": "newpkg"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&DB",
+          "value": "newdb"
+        }
+      ],
+      "kind": "struct"
+    },
+    "QuestionSelectProvider": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "QuestionType",
+          "value": "type_"
+        },
+        {
+          "kind": "field_decl",
+          "type": "i32",
+          "value": "use_index"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&List",
+          "value": "providers"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&Depend",
+          "value": "depend"
+        }
+      ],
+      "kind": "struct"
+    },
+    "SigList": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "uint",
+          "value": "count"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "kind": "nil_literal"
+                    }
+                  ],
+                  "kind": "expr_stmt"
+                }
+              ],
+              "kind": "block",
+              "value": "unsafe"
+            }
+          ],
+          "kind": "field_decl",
+          "type": "&SigResult",
+          "value": "results"
+        }
+      ],
+      "kind": "struct"
+    },
+    "SigResult": {
+      "fields": [
+        {
+          "kind": "field_decl",
+          "type": "PGPKey",
+          "value": "key"
+        },
+        {
+          "kind": "field_decl",
+          "type": "SigStatus",
+          "value": "status"
+        },
+        {
+          "kind": "field_decl",
+          "type": "SigValidity",
+          "value": "validity"
+        }
+      ],
+      "kind": "struct"
+    }
+  },
+  "types": {
+    "CbDownload": "fn(voidptr, &u8, DownloadEventType, voidptr)",
+    "CbEvent": "fn(voidptr, &Event)",
+    "CbFetch": "fn(voidptr, &u8, &u8, i32) i32",
+    "CbLog": "fn(voidptr, LogLevel, &u8, voidptr)",
+    "CbLogLine": "fn(voidptr, LogLevel, &u8)",
+    "CbProgress": "fn(voidptr, Progress, &u8, i32, uint, uint)",
+    "CbQuestion": "fn(voidptr, &Question)",
+    "ListFnCmp": "fn(voidptr, voidptr) i32",
+    "ListFnFree": "fn(voidptr)",
+    "Time": "i64"
+  }
+}
